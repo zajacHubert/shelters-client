@@ -1,0 +1,146 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.back {
+  font-size: 0.875rem;
+  color: #6b7280;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.back:hover {
+  color: #2563eb;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.editBtn {
+  font-size: 0.875rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.editBtn:hover {
+  background: #dbeafe;
+}
+
+.deleteBtn {
+  font-size: 0.875rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  background: #fff1f2;
+  color: #be123c;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.deleteBtn:hover {
+  background: #ffe4e6;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.infoCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+
+.sectionTitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9ca3af;
+  margin: 0 0 0.5rem;
+}
+
+.address {
+  font-style: normal;
+  font-size: 0.9rem;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.same {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.needsSection {
+  margin-top: 0.5rem;
+}
+
+.needsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.addNeedBtn {
+  font-size: 0.875rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.addNeedBtn:hover {
+  background: #1d4ed8;
+}
+
+.needsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.info {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.error {
+  color: #be123c;
+  font-size: 0.95rem;
+}
